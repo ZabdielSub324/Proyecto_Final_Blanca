@@ -3,11 +3,11 @@ import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
-import Contact from './components/Contact'; 
+import Contact from './components/Contact'; // contactoPage
 import NosotrosPage from './pages/NosotrosPage'; // ¡Importa el nuevo componente Nosotros!
 import './App.css';
 
-function App() {
+function App() { 
   return (
     <Router>
       <div className="App">
