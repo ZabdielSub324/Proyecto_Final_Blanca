@@ -3,7 +3,7 @@ import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
-import Contact from './components/Contact'; // contactoPage
+import Contact from './components/Contact'; // pagina de contactoPage
 import NosotrosPage from './pages/NosotrosPage'; // ¡Importa el nuevo componente Nosotros!
 import './App.css';
 
